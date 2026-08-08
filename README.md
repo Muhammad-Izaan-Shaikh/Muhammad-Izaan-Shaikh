@@ -2,13 +2,13 @@
 
 **Systems & AI product engineer.** I design and ship AI-native products with hard infrastructure — sandboxed code execution, ML pipelines, medical-grade data systems. The projects agencies quote six figures for and deliver half-working.
 
-Currently technical co-founder at **[Skkillo](https://skkillo.com)** (HKSTP-incubated, Hong Kong).
+Currently founder of **[Savvanta](https://savvanta.com)** — an AI-native skills-assessment platform.
 
 ---
 
 ### Systems I've built and run in production
 
-**[Skkillo](https://skkillo.com)** — automated hiring platform · *co-founder, technical lead*
+**[Savvanta](https://savvanta.com)** — automated hiring platform · *founder*
 100k+ lines across 5 repositories: a NestJS core enforcing every domain rule server-side; a Vue client with an embedded Monaco IDE; a FastAPI service orchestrating LLMs to generate and grade assessments; a **gVisor-isolated sandbox with Nix-provisioned toolchains for 30+ languages** so candidates can write and run real code; and an **AI token broker** that meters each candidate's AI usage against a hard budget in real time.
 
 **Oncosoft** — CT autosegmentation for radiotherapy · *co-founder*
